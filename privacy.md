@@ -23,15 +23,15 @@ The app uploads, lists, reads back (to verify backups and restore them) and dele
 
 ## Storage
 
-The backup files stay in the owner's Google Drive. They are encrypted on the owner's server (with restic) before they are uploaded, so their contents are never stored in readable form. The OAuth credentials are stored encrypted on the owner's own server and are never shared.
+The backup files stay in the owner's Google Drive. They are encrypted on the owner's server (with restic) before they are uploaded, so their contents are never stored in readable form. The OAuth credentials are kept in the owner's encrypted configuration and, on the owner's own devices, in files that only the owner's administrator account can read. They are never shared.
 
 ## Sharing
 
-No data is sold, shared or transferred to any third party. This page and the app use no analytics, advertising, tracking or cookies.
+No data is sold, shared or transferred to any third party. The app uses no analytics, advertising or tracking. This website sets no cookies of its own. It loads icons from Font Awesome (fontawesome.com), whose servers receive the visitor's IP address, as with any web request.
 
 ## Retention and deletion
 
-Backups are kept according to the owner's retention schedule and are deleted automatically when they expire. Access granted to the app can be revoked at any time at [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions).
+Backups are kept according to the owner's retention schedule and are deleted automatically when they expire. Deleted files are moved to the Drive trash, which Google empties after 30 days. Access granted to the app can be revoked at any time at [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
 ## Limited Use
 
